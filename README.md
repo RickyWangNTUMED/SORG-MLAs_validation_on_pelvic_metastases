@@ -111,7 +111,7 @@ The pipeline automatically exports numerical and graphical outputs for manuscrip
 
 ## Intended Use
 
-This code is intended for research use in external validation of survival prediction models. The generated outputs can be used to support manuscript tables, figures, and supplementary materials.
+This code is intended for research use in validating survival prediction models. The generated outputs can be used to support manuscript tables, figures, and supplementary materials.
 
 ## Notes
 
